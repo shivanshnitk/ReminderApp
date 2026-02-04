@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Vibe Coding</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0a1628 0%, #1a0a2e 50%, #2d1b4e 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 4rem);
+            font-weight: 300;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out, glow 3s ease-in-out infinite;
+        }
+
+        p {
+            font-size: clamp(1.2rem, 4vw, 2rem);
+            color: rgba(255, 255, 255, 0.85);
+            animation: fadeInUp 1s ease-out 0.3s backwards, pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                text-shadow: 0 0 20px rgba(139, 92, 246, 0.5),
+                             0 0 40px rgba(139, 92, 246, 0.3),
+                             0 0 60px rgba(139, 92, 246, 0.1);
+            }
+            50% {
+                text-shadow: 0 0 30px rgba(139, 92, 246, 0.8),
+                             0 0 60px rgba(139, 92, 246, 0.5),
+                             0 0 90px rgba(139, 92, 246, 0.3);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 0.85;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello, Shivansh!</h1>
+        <p>Welcome to Vibe Coding.</p>
+    </div>
+</body>
+</html>
